@@ -8,6 +8,13 @@
       "series": [
         "torat-menachem"
       ]
+    },
+    "Likkutei-Sichos": {
+      "title": "לקוטי שיחות",
+      "slug": "likkutei-sichos",
+      "series": [
+        "likkutei-sichos"
+      ]
     }
   }
 }
