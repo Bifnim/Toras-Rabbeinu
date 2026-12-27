@@ -1,0 +1,13 @@
+{
+  "title": "תורת רבינו",
+  "slug": "toras-rabbeinu",
+  "folders": {
+    "Toras-Menachem": {
+      "title": "תורת מנחם · התוועדויות",
+      "slug": "toras-menachem",
+      "series": [
+        "torat-menachem"
+      ]
+    }
+  }
+}
